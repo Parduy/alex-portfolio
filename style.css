@@ -113,3 +113,6 @@ footer{margin-top:96px;padding:26px 0 48px;border-top:1px solid var(--line);font
 .tl .ctx{margin:0;max-width:36em}
 .tl h4{font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.02rem;font-weight:600;color:var(--blue);margin:22px 0 6px}
 .tl h4+ul{margin:0}
+.proj h4{font-family:"Bricolage Grotesque",Arial,sans-serif;font-size:1.02rem;font-weight:600;color:var(--blue);margin:18px 0 2px}
+.proj .stack{margin-top:18px}
+.top nav a{white-space:nowrap;display:inline-block}
